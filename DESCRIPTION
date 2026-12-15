@@ -1,39 +1,60 @@
 Package: RapidFuzz
 Type: Package
 Title: String Similarity Computation Using 'RapidFuzz'
-Version: 1.1.1
-Date: 2026-08-31
+Version: 1.2.0
+Date: 2026-12-14
 Authors@R: c(
-            person("Andre", "Leite", email = "leite@castlab.org", role = c("aut", "cre")),
-            person("Hugo", "Vaconcelos", email = "hugo.vasconcelos@ufpe.br", role = "aut"),
-            person("Marcos", "Wasilew", email = "marcos.wasilew@gmail.com", role = "aut"),
-            person("Carlos", "Amorim", email = "carlos.agaf@ufpe.br", role = "aut"),
-            person("Diogo", "Bezerra", email = "diogo.bezerra@ufpe.br", role = "aut"),
-            person("Max", "Bachmann", role = ("ctb")),
-            person("Adam", "Cohen", role = c("ctb")))
-Description: Provides a high-performance interface for calculating string similarities and distances, leveraging the efficient library 'RapidFuzz' <https://github.com/rapidfuzz/rapidfuzz-cpp>. This package integrates the 'C++' implementation, allowing 'R' users to access cutting-edge algorithms for fuzzy matching and text analysis. Supported metrics include Levenshtein, Damerau-Levenshtein, Hamming, Jaro, Jaro-Winkler, Longest Common Subsequence (LCS), Optimal String Alignment (OSA), Indel, Prefix, and Postfix distances and similarities, as well as multiple fuzzy matching ratios.
+            person("André", "Leite", email = "leite@castlab.org", role = c("aut", "cre"),
+                   comment = c(ORCID = "0000-0002-4718-9766")),
+            person("Hugo", "Vasconcelos", email = "hugo.vasconcelos@ufpe.br", role = "aut",
+                   comment = c(ORCID = "0000-0001-6249-0920")),
+            person("Marcos", "Wasiliew", email = "marcos.wasiliew@gmail.com", role = "aut",
+                   comment = c(ORCID = "0009-0004-4694-3159")),
+            person("Carlos", "Amorim", email = "carlos.agaf@ufpe.br", role = "aut",
+                   comment = c(ORCID = "0000-0001-6315-8305")),
+            person("Diogo", "Bezerra", email = "diogo.bezerra@ufpe.br", role = "aut",
+                   comment = c(ORCID = "0000-0002-1216-8674")),
+            person("Júlia", "Nascimento Barreto", email = "juliabarreto@gd.seplag.pe.gov.br", role = "aut",
+                   comment = c(ORCID = "0009-0004-2851-7770")),
+            person("Hortênsia", "Nunes Braz de Oliveira",
+                   email = "hortensia.nunes@condepefidem.pe.gov.br", role = "aut",
+                   comment = c(ORCID = "0009-0002-3638-7211")),
+            person("Max", "Bachmann", role = c("ctb", "cph"),
+                   comment = "Author of the bundled rapidfuzz-cpp library"),
+            person("Adam", "Cohen", role = c("ctb", "cph"),
+                   comment = "Copyright holder of parts of the bundled rapidfuzz-cpp files fuzz.hpp and fuzz_impl.hpp"))
+Description: R bindings to 'rapidfuzz-cpp', the 'C++' string matching library of the 'RapidFuzz' project by Max Bachmann <https://github.com/rapidfuzz/rapidfuzz-cpp>, whose headers are bundled with the package. Provides a high-performance interface for calculating string similarities and distances, giving 'R' users access to its algorithms for fuzzy matching and text analysis. Supported metrics include Levenshtein, Damerau-Levenshtein, Hamming, Jaro, Jaro-Winkler, Longest Common Subsequence (LCS), Optimal String Alignment (OSA), Indel, Prefix, and Postfix distances and similarities, as well as multiple fuzzy matching ratios. This is an independent binding, not affiliated with or endorsed by the 'RapidFuzz' project.
 URL: <https://github.com/StrategicProjects/RapidFuzz>,
         <https://strategicprojects.github.io/RapidFuzz/>
-Note: This package makes use of the 'RapidFuzz' source code (v3.3.4)
+Note: This package makes use of the 'RapidFuzz' source code (v3.4.0)
         created by Max Bachmann and Adam Cohen
         (<https://github.com/rapidfuzz/rapidfuzz-cpp>).
+Copyright: The bundled 'rapidfuzz-cpp' headers (src/rapidfuzz) are
+        copyright (c) Max Bachmann and, in part, copyright (c) 2011
+        Adam Cohen, and are distributed under the MIT license; their
+        notice is reproduced in inst/COPYRIGHTS.
 License: MIT + file LICENSE
 Encoding: UTF-8
 Imports: Rcpp (>= 1.0.13), cli
 LinkingTo: Rcpp
-RoxygenNote: 7.3.3
 Suggests: knitr, rmarkdown
 VignetteBuilder: knitr
 SystemRequirements: C++17
+Config/roxygen2/version: 8.0.0
 NeedsCompilation: yes
-Packaged: 2026-08-31 22:11:55 UTC; leite
-Author: Andre Leite [aut, cre],
-  Hugo Vaconcelos [aut],
-  Marcos Wasilew [aut],
-  Carlos Amorim [aut],
-  Diogo Bezerra [aut],
-  Max Bachmann [ctb],
-  Adam Cohen [ctb]
-Maintainer: Andre Leite <leite@castlab.org>
+Packaged: 2026-12-14 23:53:11 UTC; leite
+Author: André Leite [aut, cre] (ORCID: <https://orcid.org/0000-0002-4718-9766>),
+  Hugo Vasconcelos [aut] (ORCID: <https://orcid.org/0000-0001-6249-0920>),
+  Marcos Wasiliew [aut] (ORCID: <https://orcid.org/0009-0004-4694-3159>),
+  Carlos Amorim [aut] (ORCID: <https://orcid.org/0000-0001-6315-8305>),
+  Diogo Bezerra [aut] (ORCID: <https://orcid.org/0000-0002-1216-8674>),
+  Júlia Nascimento Barreto [aut] (ORCID:
+    <https://orcid.org/0009-0004-2851-7770>),
+  Hortênsia Nunes Braz de Oliveira [aut] (ORCID:
+    <https://orcid.org/0009-0002-3638-7211>),
+  Max Bachmann [ctb, cph] (Author of the bundled rapidfuzz-cpp library),
+  Adam Cohen [ctb, cph] (Copyright holder of parts of the bundled
+    rapidfuzz-cpp files fuzz.hpp and fuzz_impl.hpp)
+Maintainer: André Leite <leite@castlab.org>
 Repository: CRAN
-Date/Publication: 2026-08-31 22:40:02 UTC
+Date/Publication: 2026-12-15 07:50:23 UTC

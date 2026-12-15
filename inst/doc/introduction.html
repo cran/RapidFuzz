@@ -342,7 +342,7 @@ code > span.er { color: #a61717; background-color: #e3d2d2; }
 
 
 <div class="sourceCode" id="cb1"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" tabindex="-1"></a><span class="fu">library</span>(RapidFuzz)</span>
-<span id="cb1-2"><a href="#cb1-2" tabindex="-1"></a><span class="co">#&gt; RapidFuzz v1.1.1 - High-performance string matching powered by rapidfuzz-cpp v3.3.4</span></span></code></pre></div>
+<span id="cb1-2"><a href="#cb1-2" tabindex="-1"></a><span class="co">#&gt; RapidFuzz v1.2.0 - High-performance string matching powered by rapidfuzz-cpp v3.4.0</span></span></code></pre></div>
 <div id="overview" class="section level2">
 <h2>Overview</h2>
 <p><code>RapidFuzz</code> provides high-performance string similarity
@@ -647,8 +647,8 @@ faster than pure R alternatives for string matching tasks.</p>
 <span id="cb17-15"><a href="#cb17-15" tabindex="-1"></a>  <span class="at">time_1000_calls =</span> <span class="fu">c</span>(bench[<span class="st">&quot;elapsed&quot;</span>], bench_base[<span class="st">&quot;elapsed&quot;</span>])</span>
 <span id="cb17-16"><a href="#cb17-16" tabindex="-1"></a>)</span>
 <span id="cb17-17"><a href="#cb17-17" tabindex="-1"></a><span class="co">#&gt;        method time_1000_calls</span></span>
-<span id="cb17-18"><a href="#cb17-18" tabindex="-1"></a><span class="co">#&gt; 1   RapidFuzz           0.003</span></span>
-<span id="cb17-19"><a href="#cb17-19" tabindex="-1"></a><span class="co">#&gt; 2 base::adist           0.051</span></span></code></pre></div>
+<span id="cb17-18"><a href="#cb17-18" tabindex="-1"></a><span class="co">#&gt; 1   RapidFuzz           0.002</span></span>
+<span id="cb17-19"><a href="#cb17-19" tabindex="-1"></a><span class="co">#&gt; 2 base::adist           0.036</span></span></code></pre></div>
 <hr />
 </div>
 <div id="summary" class="section level2">
